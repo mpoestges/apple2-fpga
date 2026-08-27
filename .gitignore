@@ -1,0 +1,33 @@
+# Simulationsergebnisse - werden von make erzeugt
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+sim/*.pgm
+sim/*.png
+
+# Assembler-Zwischenprodukte
+rom/*.o
+rom/*.bin
+
+# Erzeugte Speicherabbilder - "make gen" und "make rom" bauen sie neu
+rtl/chargen.hex
+rtl/testscreen.hex
+rtl/screen_a2.hex
+rtl/ps2_normal.hex
+rtl/ps2_shift.hex
+rtl/rom_d000.hex
+
+# Vivado
+hw/*.jou
+hw/*.log
+hw/*.str
+hw/*.cache/
+hw/*.hw/
+hw/*.runs/
+hw/*.sim/
+hw/*.gen/
+hw/*.srcs/
+hw/.Xil/
+
+# macOS
+.DS_Store
