@@ -19,6 +19,10 @@ Rückfall auf den internen Kern, falls der Chip sich nicht meldet.
 Die siebzehn Entwicklungsschritte mit dem, was jeweils geändert wurde und
 warum, stehen in [MEILENSTEINE.md](MEILENSTEINE.md).
 
+Dieser Zweig enthält den **Apple IIe enhanced**. Der ältere, ebenfalls
+vollständig laufende Apple II+ steht im Zweig
+[`apple2plus`](../../tree/apple2plus).
+
 ## Was nachgebildet ist
 
 | Baugruppe | Datei |
