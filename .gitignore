@@ -1,0 +1,60 @@
+# --- Vivado -------------------------------------------------------------
+*.jou
+*.log
+*.str
+*.rpt
+*.dcp
+*.bit
+*.ltx
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+usage_statistics_webtalk*
+
+# --- KiCad --------------------------------------------------------------
+# Projektdateien gehoeren ins Archiv, Sicherungen und Zwischenstaende nicht
+*-backups/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+~*.lck
+_autosave-*
+
+# --- Simulation ---------------------------------------------------------
+*.vvp
+*.vcd
+*.fst
+*.out
+
+# --- Assembler ----------------------------------------------------------
+# Die erzeugten .hex gehoeren dazu, die Zwischendateien nicht
+*.o
+*.map
+*.lst
+
+# --- ROM-Abbilder: NICHT einchecken -------------------------------------
+# Apples ROMs sind urheberrechtlich geschuetzt und duerfen nicht
+# weitergegeben werden. Siehe THIRD-PARTY.md.
+rtl/rom_cd.hex
+rtl/rom_ef.hex
+rtl/rom_d000.hex
+rtl/chargen_iie.hex
+*.dsk
+*.woz
+*.po
+*.hdv
+
+# --- Betriebssystem -----------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+
+# --- Sonstiges ----------------------------------------------------------
+*.zip
+*.swp
+*~
